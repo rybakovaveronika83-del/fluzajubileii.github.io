@@ -8,7 +8,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-snap-type: y mandatory;
+    scroll-snap-type: none;
 }
 
 body {
@@ -54,7 +54,6 @@ body {
     justify-content: center;
     align-items: center;
     padding: 80px 30px;
-    scroll-snap-align: start;
     text-align: center;
     position: relative;
     z-index: 1;
