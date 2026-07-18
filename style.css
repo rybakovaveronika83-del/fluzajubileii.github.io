@@ -1,421 +1,244 @@
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap');
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html{
-scroll-behavior:smooth;
-scroll-snap-type:y mandatory;
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
 }
 
-body{
-
-background:
-linear-gradient(180deg,#FFFDFB,#FFF6F4,#FFFDFB);
-
-font-family:'Montserrat',sans-serif;
-
-overflow-y:scroll;
-
-color:#5f4b4b;
-
+body {
+    background: linear-gradient(180deg, #FFFDFB, #FFF6F4, #FFFDFB);
+    font-family: 'Montserrat', sans-serif;
+    overflow-y: scroll;
+    color: #5f4b4b;
 }
 
 /* Цветочные уголки */
-
-.flowers{
-
-position:fixed;
-
-width:340px;
-
-height:340px;
-
-z-index:-1;
-
-opacity:.25;
-
-filter:blur(1px);
-
-background-repeat:no-repeat;
-
-background-size:contain;
-
+.flowers {
+    position: fixed;
+    width: 340px;
+    height: 340px;
+    z-index: -1;
+    opacity: .25;
+    filter: blur(1px);
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
-.flower-left{
-
-top:0;
-
-left:0;
-
-background-image:url("https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=80");
-
-border-bottom-right-radius:100%;
-
+.flower-left {
+    top: 0;
+    left: 0;
+    background-image: url("https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=80");
+    border-bottom-right-radius: 100%;
 }
 
-.flower-right{
-
-bottom:0;
-
-right:0;
-
-background-image:url("https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=900&q=80");
-
-border-top-left-radius:100%;
-
+.flower-right {
+    bottom: 0;
+    right: 0;
+    background-image: url("https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=900&q=80");
+    border-top-left-radius: 100%;
 }
 
-/* страницы */
-
-.page{
-
-height:100vh;
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-padding:40px;
-
-scroll-snap-align:start;
-
-text-align:center;
-
+/* Страницы */
+.page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    scroll-snap-align: start;
+    text-align: center;
 }
 
-/* общий контейнер */
-
-.content{
-
-max-width:700px;
-
-animation:fade 1.5s;
-
+/* Общий контейнер */
+.content {
+    max-width: 700px;
+    animation: fade 1.5s ease;
 }
 
-/* первый экран */
-
-.small-title{
-
-letter-spacing:8px;
-
-font-size:24px;
-
-text-transform:uppercase;
-
-color:#a8876f;
-
-margin-bottom:20px;
-
+/* Первый экран */
+.small-title {
+    letter-spacing: 8px;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #a8876f;
+    margin-bottom: 20px;
 }
 
-.hero h1{
-
-font-size:180px;
-
-font-family:'Cormorant Garamond',serif;
-
-color:#c89c7a;
-
-line-height:1;
-
+.hero h1 {
+    font-size: 180px;
+    font-family: 'Cormorant Garamond', serif;
+    color: #c89c7a;
+    line-height: 1;
 }
 
-.hero h2{
-
-font-family:'Great Vibes',cursive;
-
-font-size:70px;
-
-color:#bc7d7d;
-
-margin-top:-25px;
-
+.hero h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 70px;
+    color: #bc7d7d;
+    margin-top: -25px;
 }
 
-.line{
-
-width:140px;
-
-height:2px;
-
-background:#d4b07a;
-
-margin:40px auto;
-
+.line {
+    width: 140px;
+    height: 2px;
+    background: #d4b07a;
+    margin: 40px auto;
 }
 
-.text{
-
-font-size:24px;
-
-line-height:1.8;
-
+.text {
+    font-size: 24px;
+    line-height: 1.8;
 }
 
-.scroll{
-
-margin-top:60px;
-
-font-size:22px;
-
-color:#bc8d70;
-
-animation:bounce 2s infinite;
-
+.scroll {
+    margin-top: 60px;
+    font-size: 22px;
+    color: #bc8d70;
+    animation: bounce 2s infinite;
 }
 
-/* второй экран */
-
-.info{
-
-flex-direction:column;
-
+/* Второй экран */
+.info {
+    flex-direction: column;
 }
 
-.section-title{
-
-font-size:55px;
-
-font-family:'Cormorant Garamond',serif;
-
-margin-bottom:50px;
-
-color:#b67d7d;
-
+.section-title {
+    font-size: 55px;
+    font-family: 'Cormorant Garamond', serif;
+    margin-bottom: 50px;
+    color: #b67d7d;
 }
 
-.cards{
-
-display:flex;
-
-gap:30px;
-
-flex-wrap:wrap;
-
-justify-content:center;
-
+.cards {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
-.card{
-
-width:260px;
-
-padding:35px;
-
-border-radius:30px;
-
-background:rgba(255,255,255,.65);
-
-backdrop-filter:blur(20px);
-
-box-shadow:0 15px 40px rgba(0,0,0,.08);
-
-transition:.4s;
-
+.card {
+    width: 260px;
+    padding: 35px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, .65);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .08);
+    transition: .4s;
 }
 
-.card:hover{
-
-transform:translateY(-10px);
-
+.card:hover {
+    transform: translateY(-10px);
 }
 
-.icon{
-
-font-size:40px;
-
-margin-bottom:15px;
-
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
 }
 
-.card h3{
-
-font-family:'Cormorant Garamond',serif;
-
-font-size:34px;
-
-margin-bottom:15px;
-
-color:#b67d7d;
-
+.card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+    color: #b67d7d;
 }
 
-.card p{
-
-font-size:20px;
-
-line-height:1.8;
-
+.card p {
+    font-size: 20px;
+    line-height: 1.8;
 }
 
-.button{
-
-margin-top:50px;
-
-padding:18px 45px;
-
-border-radius:50px;
-
-text-decoration:none;
-
-background:linear-gradient(45deg,#d7b07f,#f0d7a7);
-
-color:white;
-
-font-size:20px;
-
-transition:.4s;
-
-box-shadow:0 10px 30px rgba(212,176,122,.35);
-
+.button {
+    margin-top: 50px;
+    padding: 18px 45px;
+    border-radius: 50px;
+    text-decoration: none;
+    background: linear-gradient(45deg, #d7b07f, #f0d7a7);
+    color: white;
+    font-size: 20px;
+    transition: .4s;
+    box-shadow: 0 10px 30px rgba(212, 176, 122, .35);
 }
 
-.button:hover{
-
-transform:scale(1.05);
-
+.button:hover {
+    transform: scale(1.05);
 }
 
-/* последний экран */
-
-.end h2{
-
-font-size:60px;
-
-font-family:'Cormorant Garamond',serif;
-
-color:#b67d7d;
-
+/* Последний экран */
+.end h2 {
+    font-size: 60px;
+    font-family: 'Cormorant Garamond', serif;
+    color: #b67d7d;
 }
 
-.end p{
-
-margin-top:30px;
-
-font-size:26px;
-
-line-height:1.8;
-
+.end p {
+    margin-top: 30px;
+    font-size: 26px;
+    line-height: 1.8;
 }
 
-.signature{
-
-margin-top:70px;
-
-font-size:55px;
-
-font-family:'Great Vibes',cursive;
-
-color:#bc7d7d;
-
+.signature {
+    margin-top: 70px;
+    font-size: 55px;
+    font-family: 'Great Vibes', cursive;
+    color: #bc7d7d;
 }
 
-/* анимации */
-
-@keyframes fade{
-
-from{
-
-opacity:0;
-
-transform:translateY(40px);
-
+/* Анимации */
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
-to{
-
-opacity:1;
-
-transform:translateY(0);
-
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(12px);
+    }
+    100% {
+        transform: translateY(0);
+    }
 }
 
-}
-
-@keyframes bounce{
-
-0%{
-
-transform:translateY(0);
-
-}
-
-50%{
-
-transform:translateY(12px);
-
-}
-
-100%{
-
-transform:translateY(0);
-
-}
-
-}
-
-/* телефон */
-
-@media(max-width:768px){
-
-.hero h1{
-
-font-size:120px;
-
-}
-
-.hero h2{
-
-font-size:52px;
-
-}
-
-.text{
-
-font-size:19px;
-
-}
-
-.section-title{
-
-font-size:42px;
-
-}
-
-.end h2{
-
-font-size:42px;
-
-}
-
-.signature{
-
-font-size:44px;
-
-}
-
-.card{
-
-width:100%;
-
-}
-
-.flowers{
-
-width:220px;
-
-height:220px;
-
-opacity:.18;
-
-}
-
+/* Телефон */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 120px;
+    }
+    .hero h2 {
+        font-size: 52px;
+    }
+    .text {
+        font-size: 19px;
+    }
+    .section-title {
+        font-size: 42px;
+    }
+    .end h2 {
+        font-size: 42px;
+    }
+    .signature {
+        font-size: 44px;
+    }
+    .card {
+        width: 100%;
+    }
+    .flowers {
+        width: 220px;
+        height: 220px;
+        opacity: .18;
+    }
 }
